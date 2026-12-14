@@ -1,0 +1,3 @@
+# Tree-sitter grammar source for scala
+repo = "https://github.com/tree-sitter/tree-sitter-scala"
+rev = "c76bab0092b622e34df4916d80b117436683d16e"
