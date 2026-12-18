@@ -8,7 +8,6 @@
    :entry "main.janet"
    :languages ["scala"]
    :extensions {"scala" ["scala" "sc"]}
-   :lsp {"scala" {:markers ["build.sbt" "project.scala" "build.sc"] :single-file true}}
    :toolchains [{:id "scala.sbt"
                  :language "scala"
                  :detect ["build.sbt"]

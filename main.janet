@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "scala" "treesitter")
-(semantic/register-provider "scala" "lsp")
-
 # ── Fallback highlighting ────────────────────────────────────────────────────
 
 (syntax/define-rules "scala"
@@ -30,8 +28,6 @@
             (option/set-local "indent-width" width))})
 
 # ── Formatting ───────────────────────────────────────────────────────────────
-
-(formatter/register "scala" {:command "scalafmt" :args @["--stdin"]})
 
 # ── Test detection (MUnit / ScalaTest `test("...")`) & run-gutter ────────────
 
@@ -80,3 +76,5 @@
 (keymap/set "g t" "lsp-type-definition" :scala-mode)
 (keymap/set "g i" "lsp-implementation" :scala-mode)
 (keymap/set "space c t" "scala-run-test-at-cursor" :scala-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
